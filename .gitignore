@@ -1,0 +1,5 @@
+# User config
+config.ini
+
+# SoundVolumeView runtime files
+lib/*.cfg
